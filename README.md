@@ -1,5 +1,3 @@
-![Uploading Снимок экрана 2026-12-24 в 19.25.55.png…]()
-<img width="1467" height="731" alt="Снимок экрана 2026-12-24 в 19 25 40" src="https://github.com/user-attachments/assets/0faae89d-8239-4f9d-af60-4e00bb9da33e" />
 # Дашборд продаж (Sales Dashboard)
 
 ## Задача
@@ -38,3 +36,10 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python etl.py
 streamlit run app.py
+
+
+<img width="1467" height="731" alt="Снимок экрана 2026-12-24 в 19 25 40" src="https://github.com/user-attachments/assets/0faae89d-8239-4f9d-af60-4e00bb9da33e" />
+<img width="1467" height="810" alt="Снимок экрана 2026-12-24 в 19 28 31" src="https://github.com/user-attachments/assets/1dc7a7d3-dc58-4c3d-8289-a68075689338" />
+<img width="1456" height="523" alt="Снимок экрана 2026-12-24 в 19 30 10" src="https://github.com/user-attachments/assets/a6d22507-9217-42fd-98f4-5757baa84289" />
+<img width="1468" height="716" alt="Снимок экрана 2026-12-24 в 19 30 26" src="https://github.com/user-attachments/assets/9b35691e-1d39-4dfb-b3a6-28c649db343c" /><img width="1470" height="513" alt="Снимок экрана 2026-12-24 в 19 31 19" src="https://github.com/user-attachments/assets/0a66a093-bdf9-407b-995d-f26d2affcfa4" /> <img width="1470" height="797" alt="Снимок экрана 2026-12-24 в 19 31 42" src="https://github.com/user-attachments/assets/a95e46d8-732e-4aba-a04a-8ff409e8e3a4" />
+
