@@ -1,3 +1,5 @@
+![Uploading Снимок экрана 2026-12-24 в 19.25.55.png…]()
+<img width="1467" height="731" alt="Снимок экрана 2026-12-24 в 19 25 40" src="https://github.com/user-attachments/assets/0faae89d-8239-4f9d-af60-4e00bb9da33e" />
 # Дашборд продаж (Sales Dashboard)
 
 ## Задача
